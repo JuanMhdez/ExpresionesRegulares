@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpresionesRegulares", "ExpresionesRegulares\ExpresionesRegulares.csproj", "{86492B1D-7A91-4E7A-AF7C-97D7C12778CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86492B1D-7A91-4E7A-AF7C-97D7C12778CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86492B1D-7A91-4E7A-AF7C-97D7C12778CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86492B1D-7A91-4E7A-AF7C-97D7C12778CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86492B1D-7A91-4E7A-AF7C-97D7C12778CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {305B70A6-4F7B-4E5A-A68C-E5D9E1071B51}
+	EndGlobalSection
+EndGlobal
